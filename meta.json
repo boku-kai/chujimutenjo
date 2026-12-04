@@ -1,0 +1,69 @@
+{
+ "id": "w265",
+ "repo": "chujimutenjo",
+ "repository": "https://github.com/boku-kai/chujimutenjo",
+ "title": "仲尼夢奠帖",
+ "writer": "欧陽詢",
+ "script": "行書",
+ "era": "唐",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E4%BB%B2%E5%B0%BC%E6%A2%A6%E5%A5%A0%E5%B8%96.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/a/a4/%E4%BB%B2%E5%B0%BC%E6%A2%A6%E5%A5%A0%E5%B8%96.jpg",
+   "width": 12567,
+   "height": 3738,
+   "license": "Public domain",
+   "artist": "欧阳询",
+   "credit": "https://lnmuseum.com.cn/#/collect/detail?id=21010302862117A001361&amp;pageType=1",
+   "description": "​唐代欧阳询的《仲尼梦奠帖》",
+   "date": "约627-640年"
+  }
+ ],
+ "books": [
+  {
+   "dir": "books/cm-w265",
+   "title": "仲尼夢奠帖 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:%E4%BB%B2%E5%B0%BC%E6%A2%A6%E5%A5%A0%E5%B8%96.jpg",
+   "credit": "Wikimedia Commons 「仲尼梦奠帖.jpg」 欧阳询 / Public domain",
+   "frames": [
+    {
+     "file": "books/cm-w265/images/001.jpg",
+     "thumb": "books/cm-w265/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 12567,
+     "height": 3738,
+     "rect": [
+      3835,
+      40,
+      4770,
+      3640
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 76,
+  "books": [
+   {
+    "book": "仲尼夢奠帖 (1947 年の複製)",
+    "year": "1947",
+    "source": "https://dl.ndl.go.jp/pid/1140492",
+    "holder": "国立国会図書館",
+    "count": 76,
+    "scripts": {
+     "行書": 76
+    }
+   }
+  ]
+ }
+}
